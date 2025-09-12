@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import videoDemo from "./assets/video.mp4";
 import coleLogo from "./assets/logo.png";
-import macFile from "./assets/smart-terminal_0.1.0_x64.dmg";
+import macFile from "./assets/521907be0c4efc0fa7b6aaa32fe65bc0.webp";
 
 function App() {
   const [showPopup, setShowPopup] = useState(true);
