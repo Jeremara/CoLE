@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import videoDemo from "./assets/video.mp4";
 import coleLogo from "./assets/logo.png";
+import macFile from "./assets/smart-terminal_0.1.0_x64.dmg";
 
 function App() {
   const [showPopup, setShowPopup] = useState(true);
@@ -209,7 +210,7 @@ function App() {
                           Integrates with Terminal and iTerm2
                       </p>
                       <div className="mt-6 text-center">
-                          <a href="#" className="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-gray-800 hover:bg-gray-900 transition-colors duration-200">
+                          <a href="macFile" download className="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-gray-800 hover:bg-gray-900 transition-colors duration-200">
                               Download .dmg
                               <i className="fas fa-download ml-2"></i>
                           </a>
